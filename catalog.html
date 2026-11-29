@@ -8,7 +8,7 @@
         <link rel="stylesheet" href="./bootstrap.min.css" />
         <link rel="stylesheet" href="./styles.css" />
     </head>
-    <body>
+    <body class="overflow-y-scroll">
         <header>
             <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
                 <div class="container">
@@ -16,7 +16,10 @@
                     <div class="navbar-nav ms-auto">
                         <a class="nav-link" href="./index.html">О нас</a>
                         <a class="nav-link active" aria-current="page" href="./catalog.html">Каталог</a>
-                        <a class="nav-link" href="./cart.html">Корзина</a>
+                        <a class="nav-link" href="./cart.html">
+                            Корзина
+                            <span class="badge rounded-pill bg-light text-primary ms-1" data-cart-count hidden></span>
+                        </a>
                     </div>
                 </div>
             </nav>
@@ -59,6 +62,7 @@
             </section>
 
             <p id="catalog-status" class="text-secondary" role="status" aria-live="polite"></p>
+            <p id="cart-status" class="text-success" role="status" aria-live="polite"></p>
             <section
                 id="catalog"
                 class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"
