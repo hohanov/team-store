@@ -1,0 +1,8 @@
+- Команда: @hohanov и @annasosnoviybor
+- Что делает приложение: Простой онлайн-магазин (список товаров, корзина)
+- Какие задачи я выполнял: Деплой и тестирование. Поиск и фильтрация товаров.
+- Ссылки:
+  - деплой: https://hohanov.github.io/team-store/
+  - общий репозиторий: https://github.com/hohanov/team-store
+  - доска задач: https://github.com/users/hohanov/projects/5
+- Интервью: https://youtu.be/sdOBJuRdhs4
